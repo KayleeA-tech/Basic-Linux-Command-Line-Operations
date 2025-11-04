@@ -7,35 +7,35 @@ This project demonstrates foundational Linux command-line skills performed in a 
 
 ## Environment
 Operating System: Ubuntu (Virtual Machine)
-Tools Used: Terminal, vi text editor
+Tools Used: Terminal, `vi` text editor
 
 ---
 
 ## Commands Practiced
 | Command | Description
 |----------|--------------|
-| mkdir | Create new directories |
-| cd | Change current directory |
-| pwd | Display current working directory |
-| ls | Lists files and directories |
-| vi | Create and edit text files |
-| cat | View file contents |
-| cp | Copy files |
-| mv | Move or rename files |
+| `mkdir` | Create new directories |
+| `cd` | Change current directory |
+| `pwd` | Display current working directory |
+| `ls` | Lists files and directories |
+| `vi` | Create and edit text files |
+| `cat` | View file contents |
+| `cp` | Copy files |
+| `mv` | Move or rename files |
 
 ---
 
 ## Steps Completed
-1. Created directories (week3, week3B)
-2. Created and edited text files (me.txt, mycopy.txt) using vi
-3. Viewed file contents with cat
-4. Copied and renamed files using cp and mv
-5. Verified results using ls and pwd
+1. Created directories (`week3`, `week3B`)
+2. Created and edited text files (`me.txt`, `mycopy.txt`) using `vi`
+3. Viewed file contents with `cat`
+4. Copied and renamed files using `cp` and `mv`
+5. Verified results using `ls` and `pwd`
 
 ---
 
 ## Screenshot Evidence
-
+![Linux Command Line Demo](LinuxCLO.png)
 
 ---
 
